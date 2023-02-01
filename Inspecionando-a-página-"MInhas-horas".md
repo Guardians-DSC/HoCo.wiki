@@ -23,4 +23,7 @@ No gráfico de barras você consegue ver com mais detalhes a quantidade de créd
 ![image](https://user-images.githubusercontent.com/42751604/216123966-5c01b4ca-e7bb-4413-bbf8-0c63a201b634.png)
 
 
+É isso! Obrigado pela leitura!
+
+![giphy](https://user-images.githubusercontent.com/42751604/216124435-d9672618-04a0-410d-9bbf-1a5bfd641bd8.gif)
 
