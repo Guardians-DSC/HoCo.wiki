@@ -24,13 +24,13 @@ Após clicar em finalizar cadastro, temos o seguinte resultado:
 
 Explorar as funcionalidades de baixar o certificado enviado, editar, excluir e ordenar as atividades.
 
-Baixar arquivo:
+**Baixar arquivo:**
 
 ![Group 213](https://user-images.githubusercontent.com/50140771/216120987-18b21e09-fce8-43af-a2b4-52d45d85bf91.png)
 
 **⚠️ Por favor, verifique se o arquivo foi baixado corretamente em seu dispositivo.**
 
-Editar atividade:
+**Editar atividade:**
 
 ![Group 214](https://user-images.githubusercontent.com/50140771/216121640-0073ef22-0d78-472d-a725-2d7a0bbca607.png)
 
@@ -38,6 +38,6 @@ Verificar se as informações antes adicionadas se mantem, após isso, você pod
 
 ![Group 216](https://user-images.githubusercontent.com/50140771/216122987-cd21f9bb-329f-44e3-95e9-bd965e401c28.png)
 
-Por fim, Verificar se a ordenação de atividades e o filtro por tipo de atividade complementar estão funcionando corretamente:
+**Por fim, Verificar se a ordenação de atividades e o filtro por tipo de atividade complementar estão funcionando corretamente:**
 
 ![Group 217](https://user-images.githubusercontent.com/50140771/216140843-742886cd-cf04-496c-941b-0c7e5c25a2a7.png)
