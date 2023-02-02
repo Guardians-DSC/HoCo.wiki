@@ -41,3 +41,5 @@ Verificar se as informações antes adicionadas se mantem, após isso, você pod
 **Por fim, Verificar se a ordenação de atividades e o filtro por tipo de atividade complementar estão funcionando corretamente:**
 
 ![Group 217](https://user-images.githubusercontent.com/50140771/216140843-742886cd-cf04-496c-941b-0c7e5c25a2a7.png)
+
+Obrigada por ler até aqui :heart: 
