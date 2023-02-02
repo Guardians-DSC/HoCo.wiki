@@ -12,7 +12,7 @@ Após acessar a página de _Minhas Atividades_, clique em adicionar o arquivo do
 
 ![Group 212](https://user-images.githubusercontent.com/50140771/216118077-f257a7e0-1e4e-4a78-b875-132149d51fff.png)
 
-Ao final, deve ficar assim: 
+Ao final, este é o resultado esperado: 
 
 ![Group 215](https://user-images.githubusercontent.com/50140771/216119146-beafefaf-a892-4139-9d71-0084b448d73a.png)
 
